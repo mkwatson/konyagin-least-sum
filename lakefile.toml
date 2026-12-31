@@ -1,0 +1,15 @@
+name = "konyagin"
+version = "0.1.0"
+defaultTargets = ["Konyagin"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "law"
+git = "https://github.com/mkwatson/coincidence-law.git"
+rev = "49c1313b6b48b81652165f905d9a8eb4dbf1bf0e"
+
+[[lean_lib]]
+name = "Konyagin"
+globs = ["Konyagin.+"]
