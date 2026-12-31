@@ -1,6 +1,6 @@
 # A sparse case of Konyagin's least represented sum problem
 
-Mark Watson
+Mark Watson · [doi:10.5281/zenodo.25851479](https://doi.org/10.5281/zenodo.25851479)
 
 For a nonempty set $A$ of residues modulo a prime $p$, some sum $x+y$ with $x,y\in A$ has at most $\binom{2d}{d}$ ordered representations whenever $|A|\le(\log p)^d$, simultaneously for every integer $2\le d\le\frac{1}{1000}\log\log\log\log p$ once $\log\log p\ge 2$.
 
