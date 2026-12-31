@@ -39,9 +39,9 @@ Put $D=\lfloor(\log\log Y)/1000\rfloor$. For sufficiently large $p$ we have $D\g
 $$
  f_{\lceil X\rceil}(p)\ge\lfloor X^D\rfloor.                 \tag{1}
 $$
-Radziejewska uses binary logarithms. Since $\lceil X\rceil\le\log_2 p$ eventually, the first branch of [R, Theorem 1] applies at both $j=B_D+1$ and $j=\lceil X\rceil$. It gives $f_j(p)\gg jX/(Y\log Y)$. At $j=\lceil X\rceil$ her explicit lower bound has order $X^2/(Y\log Y)$. The ratio of (1) to that bound tends to infinity.
+In its universal form, every $A$ with $1\le|A|\le X^D$ has $\nu(A)<\lceil X\rceil$, (1) is checked in Lean as `KonyCor.Proved.exists_sum_below_log_ceiling`. Radziejewska uses binary logarithms. Since $\lceil X\rceil\le\log_2 p$ eventually, the first branch of [R, Theorem 1] applies at both $j=B_D+1$ and $j=\lceil X\rceil$. It gives $f_j(p)\gg jX/(Y\log Y)$. At $j=\lceil X\rceil$ her explicit lower bound has order $X^2/(Y\log Y)$. The ratio of (1) to that bound tends to infinity.
 
-*Remark (a power saving in the sparse range).* The theorem also gives a fixed power saving, the form of Konyagin's question, for all sets of at most $X^D$ elements. Let $n\le X^D$ with $D\ge2$, put $L=\log n$ and $d=\max(2,\lceil L/Y\rceil)$. Then $d\le D$ and $n\le X^d$, so some sum has at most $B_d\le4^d\le16\,n^{(\log4)/Y}$ ordered representations. For $p$ large this is at most $16\sqrt n$. This is a deduction on paper from the formalized theorem.
+*Remark (a power saving in the sparse range).* The theorem also gives a fixed power saving, the form of Konyagin's question, for all sets of at most $X^D$ elements. Let $n\le X^D$ with $D\ge2$, put $L=\log n$ and $d=\max(2,\lceil L/Y\rceil)$. Then $d\le D$ and $n\le X^d$, so some sum has at most $B_d\le4^d\le16\,n^{(\log4)/Y}$ ordered representations. For $p$ large this is at most $16\sqrt n$. This consequence is also checked in Lean, as `KonyCor.Proved.exists_sum_with_sqrt_bound`.
 
 For fixed $d$ the theorem follows from Watson [W, Theorem 1 and (2)]. Indeed, a counterexample would give at least
 $$

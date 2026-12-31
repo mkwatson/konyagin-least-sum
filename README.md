@@ -10,6 +10,8 @@ The paper is [PAPER.md](PAPER.md) ([PDF](konyagin.pdf)). It also observes that t
 
 The statement is `Konyagin.exists_sum_with_few_representations` in [Konyagin/Statement.lean](Konyagin/Statement.lean). The proof, `Konyagin.Proved.exists_sum_with_few_representations` in [Konyagin/Proved.lean](Konyagin/Proved.lean), has the same type by definitional equality and depends only on `propext`, `Classical.choice` and `Quot.sound`. It builds on the Lean library of the coincidence-law repository, pinned by commit in `lakefile.toml`.
 
+Two corollaries are also proved, in [KonyCor](KonyCor): `KonyCor.Proved.exists_sum_with_sqrt_bound` (in the sparse range some sum has at most $16\sqrt{|A|}$ ordered representations) and `KonyCor.Proved.exists_sum_below_log_ceiling` (every set of at most $(\log p)^D$ residues, $D=\lfloor\log\log\log\log p/1000\rfloor$, has a sum with fewer than $\lceil\log p\rceil$ ordered representations). The only result the note uses without a Lean proof is Radziejewska's theorem, which it cites for comparison.
+
 ```
 lake exe cache get
 lake build

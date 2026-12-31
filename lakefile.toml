@@ -1,6 +1,6 @@
 name = "konyagin"
 version = "0.1.0"
-defaultTargets = ["Konyagin"]
+defaultTargets = ["Konyagin", "KonyCor"]
 
 [leanOptions]
 autoImplicit = false
@@ -13,3 +13,7 @@ rev = "49c1313b6b48b81652165f905d9a8eb4dbf1bf0e"
 [[lean_lib]]
 name = "Konyagin"
 globs = ["Konyagin.+"]
+
+[[lean_lib]]
+name = "KonyCor"
+globs = ["KonyCor.+"]
